@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom</title>
+</head>
+
+<style>
+.col {
+    color: blueviolet;
+}
+
+
+</style>
+
+<body >
+    <h1> plumber = 
+        <spam id="number" class="col"> 0 </spam> 
+    </h1>
+
+    <div>
+        <button onclick="increment()" id="inc">incriment</button>
+        <button onclick="decrement()" id="dec">decriment</button>
+        <button onclick="cbg()"> changeBG</button>
+    </div>
+
+    <script>
+        let count = 0;
+        const numberEle = document.getElementById("number");
+        function increment() {
+            count++;
+            numberEle.textContent = count;
+           
+            
+        }
+
+        function decrement() {
+            count--;
+            numberEle.textContent = count;
+        
+        }
+
+        function cbg() {
+  const randomHexColorCode = "#" + Math.floor(Math.random() * 16777216).toString(16).padStart(6, "0");
+  document.body.style.backgroundColor = randomHexColorCode;
+}
+        // function cbg(){
+
+        //     const randomHexColorCode = "#" + Math.floor(Math.random()*1000000);
+        
+        // document.body.style.backgroundColor = randomHexColorCode;
+        
+        // }
+    </script>
+</body>
+</html>
